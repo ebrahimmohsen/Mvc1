@@ -1,14 +1,14 @@
 using Microsoft.AspNetCore.Hosting;
+using Microsoft.AspNetCore.Routing.Constraints;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Logging;
-using Microsoft.Graph.Models;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 using WebApplication = Microsoft.AspNetCore.Builder.WebApplication;
-namespace Empty_project_1
+namespace Mvc_2
 {
     public class Program
     {
@@ -18,7 +18,7 @@ namespace Empty_project_1
             var WepApplicationBuilder = WebApplication.CreateBuilder();
 
             #region ConfigureServices
-            WepApplicationBuilder.Services.AddControllersWithViews(); 
+            WepApplicationBuilder.Services.AddControllersWithViews();
             #endregion
             var app = WepApplicationBuilder.Build();
 
@@ -29,34 +29,33 @@ namespace Empty_project_1
             }
 
             app.UseRouting();
-            app.MapGet("/", async context =>
-               {
-                   await context.Response.WriteAsync("Hello World!");
-               });
+            app.UseStaticFiles();
 
-            app.MapGet("/hamada", async context =>
+            app.MapGet("/", async context =>
             {
-                await context.Response.WriteAsync("Hello hamada!");
+                await context.Response.WriteAsync("Hello World!");
             });
-            //app.UseEndpoints(endpoints =>
+
+            //baseUrl/movies/GetMovie/10
+app.MapControllerRoute(
+    name: "Default",
+    pattern: "{controller=Movies}/{action=Index}/{id:int?}"
+   // defaults: new { action = "Index" , controller = "Movies" },
+  //  constraints: new { id = @"\d{2}" }
+    );
+
+            // app.MapGet("/Index", () => "Hello from Index!");
+            //app.MapGet("/X{name}", async context =>
             //{
-            //    endpoints.MapGet("/", async context =>
-            //    {
-            //        await context.Response.WriteAsync("Hello World!");
-            //    });
-            //}); 
+            //  //  var Name = context.GetRouteValue("name");
+
+            //    await context.Response.WriteAsync($"Hello {context.Request.RouteValues["name"]}!");
+            //});
+
             #endregion
             app.Run();
 
         }
-        }
-
-    //public static IHostBuilder CreateHostBuilder(string[] args) =>
-    //    Host.CreateDefaultBuilder(args)
-    //        .ConfigureWebHostDefaults(webBuilder =>
-    //        {
-    //            webBuilder.UseStartup<Startup>();
-    //        });
+    }
 }
-
 

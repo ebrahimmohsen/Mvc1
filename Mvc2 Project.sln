@@ -1,9 +1,9 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36518.9 d17.14
+VisualStudioVersion = 17.14.36518.9
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Empty project 1", "Empty project 1\Empty project 1.csproj", "{DCDDC821-9AF5-4CB4-8C77-88E3E71F06D6}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mvc 2", "Mvc 2\Mvc 2.csproj", "{0065DB1E-E4DC-47B4-A441-EA679AB509A9}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -11,10 +11,10 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{DCDDC821-9AF5-4CB4-8C77-88E3E71F06D6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{DCDDC821-9AF5-4CB4-8C77-88E3E71F06D6}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{DCDDC821-9AF5-4CB4-8C77-88E3E71F06D6}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{DCDDC821-9AF5-4CB4-8C77-88E3E71F06D6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0065DB1E-E4DC-47B4-A441-EA679AB509A9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0065DB1E-E4DC-47B4-A441-EA679AB509A9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0065DB1E-E4DC-47B4-A441-EA679AB509A9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0065DB1E-E4DC-47B4-A441-EA679AB509A9}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
